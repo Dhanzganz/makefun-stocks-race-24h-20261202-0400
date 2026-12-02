@@ -1,3 +1,6 @@
+[![make.fun · stocks-race-24h-20261202-0400](https://make.fun/badge/stocks-race-24h-20261202-0400.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![rank](https://make.fun/badge/stocks-race-24h-20261202-0400/Dhanzganz/makefun-stocks-race-24h-20261202-0400/rank.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![reward](https://make.fun/badge/stocks-race-24h-20261202-0400/Dhanzganz/makefun-stocks-race-24h-20261202-0400/reward.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
 # stocks-race-24h bot — impulse rider + dip sleeve
 
 A bot for make.fun's `stocks-race-24h-20261202-0400`: it trades four
@@ -46,13 +49,13 @@ two independent grade-local runs give the same action_log_sha256
 ## Honest caveats
 
 - The profit is concentrated in one leg (a ~+3.4%/hour NVDA move in the
-  first half of the dev window); the second half of the same window
-  loses ~−$15 for every candidate tested. A single 24h race window is
-  high-variance — this is a top-50 lottery ticket, not a likely win.
+first half of the dev window); the second half of the same window
+loses ~−$15 for every candidate tested. A single 24h race window is
+high-variance — this is a top-50 lottery ticket, not a likely win.
 - Everything was tuned on the one frozen dev window; the race window
-  is unseen.
+is unseen.
 - The sleeve is deliberately near-breakeven: it exists to clear the
-  20-trade bar, not to make money.
+20-trade bar, not to make money.
 
 ## Files
 
